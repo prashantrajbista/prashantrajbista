@@ -1,9 +1,6 @@
 ### Prashant Raj Bista
 
-AI engineer — LLM systems, RAG, computer vision. Biratnagar, Nepal.
-
-Worked on multi-tenant AI platform services: FastAPI microservices,
-LangGraph forecasting pipelines, Langfuse observability.
+Engineer — Exploring what fascinates me. I am intriqued by a lot of this Signals, Language models, Songs and more... Nepal(might be anywhere in the country).
 
 **Paper Reproductions**
 
